@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vstack",
+  "version": "0.17.0",
+  "description": "if you want to go fast, go deep first. vstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+  "author": {
+    "name": "Marvin Vista",
+    "email": "marvin@marvinvista.com"
+  },
+  "homepage": "https://github.com/marvinvista/vstack",
+  "repository": "https://github.com/marvinvista/vstack",
+  "license": "MIT",
+  "keywords": [
+    "vstack",
+    "vstack-mode",
+    "workflow",
+    "principles",
+    "agent-style",
+    "subagents",
+    "unslop",
+    "cursor",
+    "claude-code",
+    "codex"
+  ]
+}

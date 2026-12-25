@@ -1,0 +1,32 @@
+{
+	"name": "vstack",
+	"displayName": "vstack",
+	"version": "0.17.0",
+	"description": "if you want to go fast, go deep first. vstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+	"author": {
+		"name": "Marvin Vista",
+		"email": "marvin@marvinvista.com"
+	},
+	"homepage": "https://github.com/marvinvista/vstack",
+	"repository": "https://github.com/marvinvista/vstack",
+	"license": "MIT",
+	"logo": "assets/logo.png",
+	"keywords": [
+		"vstack",
+		"vstack-mode",
+		"workflow",
+		"principles",
+		"agent-style",
+		"subagents",
+		"unslop"
+	],
+	"category": "developer-tools",
+	"tags": [
+		"workflow",
+		"principles",
+		"review",
+		"planning"
+	],
+	"skills": "./skills/",
+	"agents": "./agents/"
+}

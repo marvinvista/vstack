@@ -1,0 +1,14 @@
+{
+  "name": "vstack",
+  "owner": {
+    "name": "Marvin Vista",
+    "email": "marvin@marvinvista.com"
+  },
+  "plugins": [
+    {
+      "name": "vstack",
+      "source": "./harness/claude-code",
+      "description": "if you want to go fast, go deep first. vstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence."
+    }
+  ]
+}
